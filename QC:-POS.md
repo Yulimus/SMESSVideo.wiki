@@ -1,0 +1,1 @@
+Berisikan daftar quick guide untuk POS
