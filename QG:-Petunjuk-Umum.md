@@ -5,6 +5,6 @@
 Pada halaman ini akan dijelaskan petunjuk umum cara penggunaan aplikasi SMESS, meliputi petunjuk tombol dan fungsi dari setiap tombol, pengaturan hak akses user pada aplikasi, dan petunjuk cara mengganti atau reset password user dari aplikasi SMESS.
 
 ### Daftar Isi
-- [Navigasi]()
-- [Hak Akses]()
-- [Ganti Password / Reset Password]()
+- [Navigasi](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Navigasi)
+- [Hak Akses](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Hak-Akses)
+- [Ganti Password / Reset Password](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Ganti-Password,-Reset-Password)
