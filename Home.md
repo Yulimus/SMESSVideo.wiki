@@ -2,6 +2,6 @@
 Welcome to the SMESS Video Tutorial! 👋 
 
 ## Quick Guide:
-- Petunjuk Umum
-- Daftar Data
+- [Petunjuk Umum](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum)
+- [Daftar Data]()
 - [Modul POS](https://github.com/Yulimus/SMESSVideo/wiki/QG:-POS)
