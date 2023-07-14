@@ -1,6 +1,8 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
 > [◀️ Kembali Ke QG: Petunjuk Umum](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum)
 
+[![Cover Hak Akses](https://github.com/Yulimus/SMESSVideo/assets/95454629/d92ba574-1601-47a6-8a91-0f0c0b8eb577)](https://drive.google.com/file/d/1a-y9qYN5uTOr8KRRYO4KwLa5xEJwtvrI/view?usp=drive_link)
+
 ## Master User
 
 - Form ini berfungsi untuk mengelola akun user pada saat login SMESS, seperti buat akun baru, edit akun, dan hapus akun.
