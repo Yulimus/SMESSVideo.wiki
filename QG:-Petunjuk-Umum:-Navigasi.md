@@ -1,6 +1,8 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
 > [◀️ Kembali Ke QG: Petunjuk Umum](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum)
 
+[![Cover Navigasi](https://github.com/Yulimus/SMESSVideo/assets/95454629/b842de50-1577-4e5e-82fb-8e9537956b6f)](https://drive.google.com/file/d/11iKg9-0x536VvR4qAK908vqs_1lSrPIl/view?usp=drive_link)
+
 ## Navigasi Tanggal
 
 * Di setiap laporan, user harus memilih tanggal laporan dengan meng-klik panah pada baris tanggal kemudian muncul kalender seperti berikut:
