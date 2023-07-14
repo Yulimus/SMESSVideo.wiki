@@ -1,5 +1,5 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
-> [◀️ Kembali Ke QG List Data](https://github.com/Yulimus/Quick.Guide.SMESS/wiki/QG:-Purchase:-Home)
+> [◀️ Kembali Ke QG List Data](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List-Data)
 
 [![Cover Price List Link](https://github.com/Yulimus/SMESSVideo/assets/95454629/0a2c6ce5-d2ce-4592-bf7f-00235accb7dc)](https://drive.google.com/file/d/10EUBg2b4f1pZ9AWThP5Qkf8T9jPNpt4o/view?usp=share_link)
 
