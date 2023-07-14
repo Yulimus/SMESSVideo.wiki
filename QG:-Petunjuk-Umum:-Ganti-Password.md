@@ -1,6 +1,8 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
 > [◀️ Kembali Ke QG: Petunjuk Umum](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum)
 
+[![Cover Ganti Password](https://github.com/Yulimus/SMESSVideo/assets/95454629/feca86fe-d6e1-4d19-8b07-b1bbbbf498ab)](https://drive.google.com/file/d/1LKRdT2FVBUfV_7dQeRpctUeinvBOILTy/view?usp=drive_link)
+
 ## Ganti Password
 
 - Form ini berfungsi untuk ganti password akun user yang sedang login di SMESS.
