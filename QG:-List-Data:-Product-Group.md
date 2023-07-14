@@ -1,7 +1,7 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
 > [◀️ Kembali Ke QG List Data](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List-Data)
 
-[![Cover Product Group Link](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/e4bc734b-d449-4ce5-94d9-2df9b736f723)](https://drive.google.com/file/d/1GlGdmPgRoBwmze3w1lASHH_USdSN9ADW/view?usp=share_link)
+[![Cover Product Group Link](https://github.com/Yulimus/SMESSVideo/assets/95454629/8cd8922f-d8bf-470e-9746-bc493641c894)](https://drive.google.com/file/d/1GlGdmPgRoBwmze3w1lASHH_USdSN9ADW/view?usp=share_link)
 
 ## Product Group
 
