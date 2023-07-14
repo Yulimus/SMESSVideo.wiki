@@ -5,7 +5,12 @@
 Pada halaman ini akan dijelaskan penggunaan form untuk mengelola data-data yang diperlukan pada aplikasi SMESS agar bisa dijalankan secara optimal. List data berikut untuk menunjang penggunaan semua modul yang ada pada SMESS contohnya untuk _purchase_, _sales_, _inventory_, _point of sale_.
 
 ### Daftar Isi
-* [Customer](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Customer)
+* Customer Data
+   * [Customer Group]()
+   * [Customer Type]()
+   * [Customer Market Segmentation]()
+   * [Customer Sales Area]()
+   * [Customer](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Customer)
 * Product Data
    * [Product Group](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Product-Group)
    * [Brand](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Brand)
