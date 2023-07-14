@@ -20,7 +20,7 @@ Pada halaman ini akan dijelaskan penggunaan form untuk mengelola data-data yang 
 * [Warehouse](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Warehouse)
 * [Location](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Location)
 * POS
-   * Session Reference Data
-   * Member Data
-   * Payment Option
-   * Bonus
+   * [Session Reference Data](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Session-Reference-Data)
+   * [Member Data](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Member-Data)
+   * [Payment Option](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Payment-Option)
+   * [Bonus](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Bonus)
