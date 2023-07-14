@@ -1,6 +1,8 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
 > [◀️ Kembali Ke QG List Data](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List-Data)
 
+[![Cover Product Link](https://github.com/Yulimus/SMESSVideo/assets/95454629/da02c61f-9241-4479-bb5a-e7d5f16783d5)](https://drive.google.com/file/d/1b9YfFCNkZhUdoQtLIZZsQAknJ3dTwCXF/view?usp=drive_link)
+
 ## Product
 
 - Form ini digunakan khusus untuk menginput data produk yang ada.
