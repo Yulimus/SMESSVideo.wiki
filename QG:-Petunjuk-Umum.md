@@ -7,4 +7,4 @@ Pada halaman ini akan dijelaskan petunjuk umum cara penggunaan aplikasi SMESS, m
 ### Daftar Isi
 - [Navigasi](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Navigasi)
 - [Hak Akses](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Hak-Akses)
-- [Ganti Password / Reset Password](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Ganti-Password,-Reset-Password)
+- [Ganti Password](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Ganti-Password)
