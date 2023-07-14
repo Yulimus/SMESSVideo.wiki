@@ -1,6 +1,8 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
 > [◀️ Kembali Ke QG List Data](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List-Data)
 
+[![Cover Customer Link](https://github.com/Yulimus/SMESSVideo/assets/95454629/3db78b33-8eb8-4fb5-96dd-0de10acafb1f)](https://drive.google.com/file/d/1k8Z9rB5w7PTUwq5UKIOtk1UCypLVVR-o/view?usp=drive_link)
+
 ## Customer
 
 - Form ini digunakan khusus untuk data customer dengan informasi yang detail. Untuk alamat, contact person dan bank account, user dapat menginput lebih dari satu dalam customer tersebut.
