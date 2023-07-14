@@ -6,10 +6,10 @@ Pada halaman ini akan dijelaskan penggunaan form untuk mengelola data-data yang 
 
 ### Daftar Isi
 * Customer Data
-   * [Customer Group]()
-   * [Customer Type]()
-   * [Customer Market Segmentation]()
-   * [Customer Sales Area]()
+   * [Customer Group](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Customer-Group)
+   * [Customer Type](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Customer-Type)
+   * [Customer Market Segmentation](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Customer-Market-Segmentation)
+   * [Customer Sales Area](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Customer-Sales-Area)
    * [Customer](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Customer)
 * Product Data
    * [Product Group](https://github.com/Yulimus/SMESSVideo/wiki/QG:-List:-Product-Group)
