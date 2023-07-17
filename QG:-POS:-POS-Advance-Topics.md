@@ -1,5 +1,5 @@
 ![banner wiki AJMN](https://user-images.githubusercontent.com/94882999/169018270-e409af7c-8d8d-4111-8d9c-c7d45fc3982f.png)
-> [◀️ Kembali Ke QG POS: Home](https://github.com/Yulimus/Quick.Guide.SMESS/wiki/QG:-POS:-Home)
+> [◀️ Kembali Ke QG POS](https://github.com/Yulimus/SMESSVideo/wiki/QG:-POS)
 
 ## POS Advance Topics
 
