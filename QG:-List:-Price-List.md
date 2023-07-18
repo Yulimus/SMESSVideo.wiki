@@ -12,7 +12,7 @@
 
 - Klik pada menu `Master Data` → `Product Data` → `Price List`, maka akan muncul tampilan form seperti pada gambar.
 
-   ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/dd98c8e1-d87a-4934-ac9b-6f7c0d284c26)
+   ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/26b00e00-c735-422f-a69d-f74eb36e9d23)
 
 - Berikut ini contoh untuk input data unit price untuk setiap produk yang ada.
    - Isi `Code No` atau `Description` untuk filter produk apa yang ingin input harga.
@@ -23,18 +23,18 @@
 
    - Klik `Filter` untuk menampilkan price list dari setiap produk.
 
-      ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/41121d65-165c-4340-8d8e-e588add7dbee)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/986eda43-63ce-4b12-97bc-dbbc9aa1fd2b)
 
    - Setelah price list muncul, user dapat input harga barang dengan cara mengisi tabel pada kolom `Unit Price`, `Discount`, dan `Max Qty`.
 
-      ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/485f9978-d721-4ea9-8ead-bfc9fbc3688b)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/c16695a8-0b6f-4124-a626-5584c0296bfd)
 
    - Input `Unit Price`, `Discount`, dan `Max Qty` pada tabel maka otomatis data harga langsung tersimpan.
 
-      ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/72f20ff9-11f6-43cd-b480-c224c32c0de9)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/776289a3-fdca-4c5e-93fa-684ffb01cac2)
 
    - Klik `Print` untuk cetak price list, setelah klik akan muncul form print preview seperti berikut.
 
-      ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/50495875-da7d-465b-81a3-a215899d94fd) 
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/6e58ebdf-a050-4058-98d4-3fd968d627a7)
 
-   - [Cara navigasi tombol print](https://github.com/Yulimus/Quick.Guide.SMESS/wiki/QG:-Sales:-Home:-Petunjuk-Umum:-Navigasi#navigasi-print)
+   - [Cara navigasi tombol print](https://github.com/Yulimus/SMESSVideo/wiki/QG:-Petunjuk-Umum:-Navigasi#navigasi-print)
