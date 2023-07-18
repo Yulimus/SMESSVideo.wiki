@@ -16,11 +16,11 @@
 
 - Berikut ini contoh untuk membuat data grup customer yang baru.
 
-   ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/5c8c4540-4340-4d1d-a096-4dd72bf62498)
+   ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/018a93e7-7b33-439b-b5fe-6e2bd35e0d75)
 
    - Klik `New`, kemudian isi `Customer Group Code` dan `Description`.
    - Jika sudah, klik `OK` maka akan muncul pesan konfirmasi untuk simpan data.
 
-      ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/6d5dead5-3479-4225-8a31-cc8cf01471ef)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/2d3187b2-439d-45fa-b0d4-f2e77f978e81)
 
    - Pilih `Yes`, maka data grup customer baru sudah tersimpan.
