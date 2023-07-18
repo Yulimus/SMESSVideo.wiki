@@ -8,20 +8,20 @@
 - Laporan yang berisi data bonus yang telah dibuat.
 - Posisi laporan ini ada pada menu seperti pada gambar.
 
-   ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/97af2cd0-a748-4225-9171-154e22098fb0)
+   ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/76ee0a9d-3357-4cc0-bc45-f51b271e3239)
 
 - Klik `Reports` → `Sales Report` → `Bonus`, maka akan muncul tampilan form seperti pada gambar.
 
-   ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/5a0b173d-5d79-40de-a8e2-2d84c6422991)
+   ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/1e96acd5-64e4-4c78-91d5-242014f4ccd7)
 
 - Berikut ini cara menggunakan form laporan bonus.
    - Atur tanggal `Start Date` dan `End Date` yang diinginkan.
    - Atur filter bisa berdasarkan `Bonus`, `Product`, `Customer`, `Cust. Type`, `Cust.Segmentation`, `Sales Area`, `Sales Person`, `Sales Person Group`. 
    - Klik `Show`, maka laporan akan tampil seperti gambar berikut.
 
-      ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/e29bcc9c-9573-4577-a056-eb8807d9239f)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/fcd914d8-20d2-4db0-b201-1589f976ac28)
 
    - Klik `Export CSV` jika ingin ekspor data bonus menjadi file csv.
 
-      ![image](https://github.com/Yulimus/Quick.Guide.SMESS/assets/95454629/7e0e61ec-1b64-48b8-aff1-fd9c966e8c3a)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/02f999be-a000-486c-a7f0-be945d29830e)
   
