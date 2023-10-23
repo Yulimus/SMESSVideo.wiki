@@ -45,7 +45,7 @@
 
       ![image](https://user-images.githubusercontent.com/95454629/226530453-ad6c059e-49a4-4f58-b751-24b09aac551f.png)
 
-      ![image](https://user-images.githubusercontent.com/95454629/226530947-2356958f-e80e-4d78-8fd0-4a0bd8b9e7ce.png)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/53660f47-b32b-46c2-854e-436a0920e39b)
 
    - Untuk [Multiple Payment](https://github.com/Yulimus/SMESSVideo/wiki/_new#multiple-payment), tekan `F2` kemudian ada konfirmasi reset payment lalu pilih `Yes`.
 
@@ -69,7 +69,7 @@
 
    - Klik `OK` atau tekan `F5` jika selesai proses pembayarannya kemudian simpan data dan cetak struk.
 
-      ![image](https://user-images.githubusercontent.com/95454629/226544438-00456f42-297a-4fcd-8457-f02d214c6ea4.png)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/801445c5-324f-4756-b97b-2e2e5c46681e)
 
 #### Find Transaction, New Transaction, Next Transaction, Void Transaction 
 [![POS (find, new, next, void)](https://github.com/Yulimus/SMESSVideo/assets/95454629/88262e1b-a537-456c-8b94-d7b205a7d6cc)](https://drive.google.com/file/d/1Kauqq6RJd86xRP-_SMtCIBWx5fl5pg5c/view?usp=drive_link)
@@ -137,7 +137,7 @@
 
    - Berikut ini contoh cetakan klaim bonus.
 
-      ![image](https://user-images.githubusercontent.com/95454629/227451807-5e1d4b5b-3a6f-4830-895c-302ff4297d07.png)
+      ![image](https://github.com/Yulimus/SMESSVideo/assets/95454629/5307b05a-8a7d-4f04-93e8-2f68f87cbd29)
 
 - Tekan `F3` atau klik `POS Return`,  maka muncul tampilan seperti berikut.
 
